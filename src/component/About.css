@@ -1,0 +1,12 @@
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:10px;
+}

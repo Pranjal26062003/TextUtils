@@ -1,5 +1,6 @@
 .App {
   text-align: center;
+  color: Red;
 }
 
 .App-logo {
@@ -15,6 +16,7 @@
 
 .App-header {
   background-color: #282c34;
+  /* background-color: #0F172A; */
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -35,4 +37,10 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+
+.heading {
+  color: rgb(38, 10, 163);
+  text-align: center;
 }
